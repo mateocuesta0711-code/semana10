@@ -1,0 +1,9 @@
+1: Como ciudadano quiero registrar una denuncia para dejar evidencia y que la comunidad pueda actuar.
+
+2:Como coordinador quiero recibir un reporte consolidado semanal para identificar patrones y tomar decisiones oportunas.
+
+3:Como miembro del equipo quiero filtrar incidencias por tipo o zona para organizar mejor el seguimiento.
+
+4:Como administrador quiero asignar responsables a cada caso para garantizar que se atienda con claridad y orden.
+
+5:Como ciudadano quiero recibir notificaciones sobre el avance de mi reporte para mantenerme informado y confiar en el proceso.

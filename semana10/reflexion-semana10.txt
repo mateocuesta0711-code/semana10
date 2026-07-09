@@ -1,0 +1,6 @@
+Las metodologías ágiles ayudan a organizar mejor una comunidad porque permiten priorizar tareas, trabajar en iteraciones y entregar mejoras continuas sin esperar al final del proyecto.
+Esto da claridad y orden al equipo, evitando la improvisación.
+La automatización, cuando se usa con responsabilidad, facilita procesos repetitivos como notificaciones o recordatorios, liberando tiempo para actividades más estratégicas.
+Además, canales como Telegram fortalecen la coordinación, ya que permiten comunicación inmediata y alertas oportunas. 
+ Sin embargo, es clave mantener supervisión humana y protocolos de seguridad para proteger la privacidad y evitar errores.
+En conjunto, estas herramientas potencian la participación ciudadana, mejoran la eficiencia y refuerzan la confianza comunitaria, siempre que se usen con criterio y transparencia.
